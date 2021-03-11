@@ -49,4 +49,10 @@ Custom fonts are an easy and fun way to decorate your website. It's easy to use 
 ## How do I test if my site works without a custom font?
 I use Google Chrome as my standard web browser, and fortunatly, they've got an extension page with millions of extensions. To disable custom fonts I used this extension called [Block Web Fonts](https://chrome.google.com/webstore/detail/block-webfonts/llpabpkghlifnicmhgcddobjmljicmla).
 
-![Image that shows the storepage of the extension]()
+![Image that shows the storepage of the extension](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/extensionBlockWebFonts.JPG)
+
+## Non displaying custom fonts in practise
+
+### Vasilis
+The first site I tested was Vasilis.nl, because I knew something would break (Vasilis concentrates on creativity and is a big inspiration so definatly check him out!). He uses a very condensed font, which uses very little space. If you disable the custom font, you can only see half of the sentence. To fix this, I suggest change the position on the right, so it can never exceed the window.
+![](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/fontTestVasilis.jpg)
