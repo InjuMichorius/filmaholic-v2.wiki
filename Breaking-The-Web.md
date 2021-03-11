@@ -19,15 +19,19 @@ I use Google Chrome as my standard web browser, and fortunatly, they've got an e
 
 ## Non displaying images in practise
 
+### Montessori College Arnhem
 First I tested my old school's site. When you enter the site you'll be greeted by a pop-up. I decided to test this right away. If you remove the images, the pop-up will be transparent, making it a lot harder to read. The alt-text is only visible for a half and we're missing the kids. To improve the site, I'd suggest giving the pop-up a background-color and change the position of the image so the alt-text is fully visible.
 ![](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/imageTestMontessori.jpg)
 
+### Reddit
 The second site I tested was Reddit. I don't really know what's going on here, but it looks like the site is showing code. I can recognize some elements like S, BR and LI. S and BR shouldn't be used in this context, because they are being used for styling.
 ![](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/imageTestReddit.jpg)
 
+### Hogeschool van Amsterdam
 The last site I checked was our school site, and it shows a big mistake! When entering the site, you're greeted with a image that gives you the options: "opleidingen", "Coronavirus Informatie", "open avond 30 maart" and "Werken en Studeren". When I  disable images, I don't get to see these options anymore. Fixing this problem is very easy and the fact that this is even coded this way is confusing. Seperate the image element and it should work fine!
 ![](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/imageTestHVA.jpg)
 
+### Unsplash
 Bonus! I decided to take a look at Unsplash, a site where you can get pictures for free. This site is one of the few that actually uses alt-text how it's supposed to be used. They also took the time to use gradients that match the picture.
 ![](https://github.com/InjuMichorius/progressive-web-apps-2021/blob/master/images/README%20images/imageTestUnsplash.jpg)
 
