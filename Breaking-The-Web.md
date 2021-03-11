@@ -15,6 +15,9 @@ A fitting image can make or break your site. That's why it's important to make s
 
 I use Google Chrome as my standard web browser, and fortunatly, they've got an extension page with millions of extensions. To disable images I used this extension called [Images ON/OFF](https://chrome.google.com/webstore/detail/images-onoff/nfmlhilnjccdggifdbhnhkffmjgalbgg/related?hl=nl).
 
+![Image that shows the storepage of the extension]()
+
+## How do sites solve this problem?
 
 
 Zoek uit hoe je dit kunt testen (hoe kun je een feature ‘uitzetten’)
