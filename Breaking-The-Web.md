@@ -37,3 +37,16 @@ Bonus! I decided to take a look at Unsplash, a site where you can get pictures f
 
 
 # Turning off custom fonts
+Custom fonts are an easy and fun way to decorate your website. It's easy to use and pretty stable, aldo there are some situations where a custom font is not able to load. In most cases, this will not be a problem; the fonts have about the same size, but not always.
+
+## Why is my custom font not showing?
+* **Incorrect Link:** your link is incorrect.
+* **Font Name Misspelled:** you've misspelled the font name in your CSS file.
+* **Wrong File Extension:** Not all browser support every font type.
+* **Files Are Missing:** in case of font-face; you've got no fonts in the folder
+* **The Website Hosting The Custom Font Is Down:** if you're using a external site to host your custom font, it's possible the service is down.
+
+## How do I test if my site works without a custom font?
+I use Google Chrome as my standard web browser, and fortunatly, they've got an extension page with millions of extensions. To disable custom fonts I used this extension called [Block Web Fonts](https://chrome.google.com/webstore/detail/block-webfonts/llpabpkghlifnicmhgcddobjmljicmla).
+
+![Image that shows the storepage of the extension]()
