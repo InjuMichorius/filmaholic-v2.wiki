@@ -6,7 +6,7 @@ To solve this problem I use NPM Compression. I read the documentation and watche
 
 **This is the code I wrote**
 
-``JS
+``js
 const compression = require('compression')
 
 //Code that minifies files
