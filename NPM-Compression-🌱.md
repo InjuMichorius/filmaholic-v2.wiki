@@ -5,7 +5,8 @@ When writing code, it is important to keep your environment clean and organized 
 To solve this problem I use NPM Compression. I read the documentation and watched this tutorial [video](https://www.youtube.com/watch?v=jZ6x5Ab7Bgc).
 
 **This is the code I wrote**
-``javascript
+
+``JS
 const compression = require('compression')
 
 //Code that minifies files
